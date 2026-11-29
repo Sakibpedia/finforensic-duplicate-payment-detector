@@ -1,0 +1,776 @@
+{
+  "summary": "7 duplicate candidates",
+  "candidates": [
+    {
+      "pair": [
+        0,
+        86
+      ],
+      "payee": "payee 09",
+      "amount": 3806.34
+    },
+    {
+      "pair": [
+        80,
+        81
+      ],
+      "payee": "structuring demo",
+      "amount": 9500.0
+    },
+    {
+      "pair": [
+        80,
+        82
+      ],
+      "payee": "structuring demo",
+      "amount": 9500.0
+    },
+    {
+      "pair": [
+        80,
+        83
+      ],
+      "payee": "structuring demo",
+      "amount": 9500.0
+    },
+    {
+      "pair": [
+        81,
+        82
+      ],
+      "payee": "structuring demo",
+      "amount": 9500.0
+    },
+    {
+      "pair": [
+        81,
+        83
+      ],
+      "payee": "structuring demo",
+      "amount": 9500.0
+    },
+    {
+      "pair": [
+        82,
+        83
+      ],
+      "payee": "structuring demo",
+      "amount": 9500.0
+    }
+  ],
+  "ml_risk": {
+    "summary": "87 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.7347
+      },
+      {
+        "index": 1,
+        "risk": 0.7437
+      },
+      {
+        "index": 2,
+        "risk": 0.782
+      },
+      {
+        "index": 3,
+        "risk": 0.8389
+      },
+      {
+        "index": 4,
+        "risk": 0.808
+      },
+      {
+        "index": 5,
+        "risk": 0.673
+      },
+      {
+        "index": 6,
+        "risk": 0.7036
+      },
+      {
+        "index": 7,
+        "risk": 0.8336
+      },
+      {
+        "index": 8,
+        "risk": 0.8249
+      },
+      {
+        "index": 9,
+        "risk": 0.781
+      },
+      {
+        "index": 10,
+        "risk": 0.6459
+      },
+      {
+        "index": 11,
+        "risk": 0.7622
+      },
+      {
+        "index": 12,
+        "risk": 0.86
+      },
+      {
+        "index": 13,
+        "risk": 0.8135
+      },
+      {
+        "index": 14,
+        "risk": 0.7065
+      },
+      {
+        "index": 15,
+        "risk": 0.6785
+      },
+      {
+        "index": 16,
+        "risk": 0.7738
+      },
+      {
+        "index": 17,
+        "risk": 0.7725
+      },
+      {
+        "index": 18,
+        "risk": 0.878
+      },
+      {
+        "index": 19,
+        "risk": 0.6421
+      },
+      {
+        "index": 20,
+        "risk": 0.6739
+      },
+      {
+        "index": 21,
+        "risk": 0.7762
+      },
+      {
+        "index": 22,
+        "risk": 0.6598
+      },
+      {
+        "index": 23,
+        "risk": 0.7293
+      },
+      {
+        "index": 24,
+        "risk": 0.7406
+      },
+      {
+        "index": 25,
+        "risk": 0.7802
+      },
+      {
+        "index": 26,
+        "risk": 0.8079
+      },
+      {
+        "index": 27,
+        "risk": 0.8978
+      },
+      {
+        "index": 28,
+        "risk": 0.8026
+      },
+      {
+        "index": 29,
+        "risk": 0.8054
+      },
+      {
+        "index": 30,
+        "risk": 0.7679
+      },
+      {
+        "index": 31,
+        "risk": 0.7654
+      },
+      {
+        "index": 32,
+        "risk": 0.768
+      },
+      {
+        "index": 33,
+        "risk": 0.7988
+      },
+      {
+        "index": 34,
+        "risk": 0.7866
+      },
+      {
+        "index": 35,
+        "risk": 0.6913
+      },
+      {
+        "index": 36,
+        "risk": 0.7601
+      },
+      {
+        "index": 37,
+        "risk": 0.796
+      },
+      {
+        "index": 38,
+        "risk": 0.7991
+      },
+      {
+        "index": 39,
+        "risk": 0.7751
+      },
+      {
+        "index": 40,
+        "risk": 0.7021
+      },
+      {
+        "index": 41,
+        "risk": 0.7207
+      },
+      {
+        "index": 42,
+        "risk": 0.7551
+      },
+      {
+        "index": 43,
+        "risk": 0.6933
+      },
+      {
+        "index": 44,
+        "risk": 0.8046
+      },
+      {
+        "index": 45,
+        "risk": 0.6737
+      },
+      {
+        "index": 46,
+        "risk": 0.7693
+      },
+      {
+        "index": 47,
+        "risk": 0.7562
+      },
+      {
+        "index": 48,
+        "risk": 0.8331
+      },
+      {
+        "index": 49,
+        "risk": 0.8126
+      },
+      {
+        "index": 50,
+        "risk": 0.7929
+      },
+      {
+        "index": 51,
+        "risk": 0.843
+      },
+      {
+        "index": 52,
+        "risk": 0.7698
+      },
+      {
+        "index": 53,
+        "risk": 0.6879
+      },
+      {
+        "index": 54,
+        "risk": 0.8067
+      },
+      {
+        "index": 55,
+        "risk": 0.7552
+      },
+      {
+        "index": 56,
+        "risk": 0.8075
+      },
+      {
+        "index": 57,
+        "risk": 0.803
+      },
+      {
+        "index": 58,
+        "risk": 0.7291
+      },
+      {
+        "index": 59,
+        "risk": 0.7678
+      },
+      {
+        "index": 60,
+        "risk": 0.6704
+      },
+      {
+        "index": 61,
+        "risk": 0.8401
+      },
+      {
+        "index": 62,
+        "risk": 0.8377
+      },
+      {
+        "index": 63,
+        "risk": 0.7568
+      },
+      {
+        "index": 64,
+        "risk": 0.8055
+      },
+      {
+        "index": 65,
+        "risk": 0.8478
+      },
+      {
+        "index": 66,
+        "risk": 0.7658
+      },
+      {
+        "index": 67,
+        "risk": 0.7539
+      },
+      {
+        "index": 68,
+        "risk": 0.7446
+      },
+      {
+        "index": 69,
+        "risk": 0.7742
+      },
+      {
+        "index": 70,
+        "risk": 0.7683
+      },
+      {
+        "index": 71,
+        "risk": 0.6731
+      },
+      {
+        "index": 72,
+        "risk": 0.8067
+      },
+      {
+        "index": 73,
+        "risk": 0.738
+      },
+      {
+        "index": 74,
+        "risk": 0.7761
+      },
+      {
+        "index": 75,
+        "risk": 0.7281
+      },
+      {
+        "index": 76,
+        "risk": 0.8231
+      },
+      {
+        "index": 77,
+        "risk": 0.7571
+      },
+      {
+        "index": 78,
+        "risk": 0.7909
+      },
+      {
+        "index": 79,
+        "risk": 0.7995
+      },
+      {
+        "index": 80,
+        "risk": 0.8584
+      },
+      {
+        "index": 81,
+        "risk": 0.8584
+      },
+      {
+        "index": 82,
+        "risk": 0.8584
+      },
+      {
+        "index": 83,
+        "risk": 0.8584
+      },
+      {
+        "index": 84,
+        "risk": 0.8538
+      },
+      {
+        "index": 85,
+        "risk": 0.8538
+      },
+      {
+        "index": 86,
+        "risk": 0.7347
+      }
+    ]
+  },
+  "rule_engine": {
+    "summary": "6 rule alerts"
+  },
+  "explanations": [
+    {
+      "subject": "Entity 11",
+      "reasons": [
+        "ML model risk is high (0.73)"
+      ],
+      "combined_score": 0.3674
+    },
+    {
+      "subject": "Entity 20",
+      "reasons": [
+        "ML model risk is high (0.74)"
+      ],
+      "combined_score": 0.3719
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.391
+    },
+    {
+      "subject": "Entity 20",
+      "reasons": [
+        "ML model risk is high (0.84)"
+      ],
+      "combined_score": 0.4194
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.404
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.3365
+    },
+    {
+      "subject": "Entity 03",
+      "reasons": [
+        "ML model risk is high (0.70)"
+      ],
+      "combined_score": 0.3518
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.83)"
+      ],
+      "combined_score": 0.4168
+    },
+    {
+      "subject": "Entity 19",
+      "reasons": [
+        "ML model risk is high (0.82)"
+      ],
+      "combined_score": 0.4124
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3905
+    },
+    {
+      "subject": "Entity 04",
+      "reasons": [
+        "ML model risk is medium (0.65)"
+      ],
+      "combined_score": 0.323
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3811
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.86)"
+      ],
+      "combined_score": 0.43
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4068
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.71)"
+      ],
+      "combined_score": 0.3533
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is medium (0.68)"
+      ],
+      "combined_score": 0.3392
+    },
+    {
+      "subject": "Entity 13",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3869
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3862
+    },
+    {
+      "subject": "Entity 09",
+      "reasons": [
+        "ML model risk is high (0.88)"
+      ],
+      "combined_score": 0.439
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.64)"
+      ],
+      "combined_score": 0.3211
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.337
+    },
+    {
+      "subject": "Entity 02",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3881
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.66)"
+      ],
+      "combined_score": 0.3299
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.73)"
+      ],
+      "combined_score": 0.3646
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.74)"
+      ],
+      "combined_score": 0.3703
+    },
+    {
+      "subject": "Entity 03",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3901
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4039
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.90)"
+      ],
+      "combined_score": 0.4489
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.4013
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4027
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.384
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3827
+    },
+    {
+      "subject": "Entity 13",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.384
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.3994
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.79)"
+      ],
+      "combined_score": 0.3933
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is medium (0.69)"
+      ],
+      "combined_score": 0.3457
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.38
+    },
+    {
+      "subject": "Entity 08",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.398
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.3996
+    },
+    {
+      "subject": "Entity 02",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3876
+    },
+    {
+      "subject": "Entity 01",
+      "reasons": [
+        "ML model risk is high (0.70)"
+      ],
+      "combined_score": 0.351
+    },
+    {
+      "subject": "Entity 06",
+      "reasons": [
+        "ML model risk is high (0.72)"
+      ],
+      "combined_score": 0.3604
+    },
+    {
+      "subject": "Entity 18",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3775
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is medium (0.69)"
+      ],
+      "combined_score": 0.3467
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.4023
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.3368
+    },
+    {
+      "subject": "Entity 08",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3846
+    },
+    {
+      "subject": "Entity 14",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3781
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.83)"
+      ],
+      "combined_score": 0.4165
+    },
+    {
+      "subject": "Entity 18",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4063
+    }
+  ],
+  "drift": {
+    "summary": "PSI 6.5612 (significant)",
+    "psi": 6.5612,
+    "level": "significant",
+    "needs_review": true
+  },
+  "run_id": 2
+}
